@@ -11,7 +11,7 @@ from stashapi.stashapp import StashInterface
 # Constants
 # ---------------------------------------------------------------------------
 
-PLUGIN_ID = "whisparr-metadata-sync"
+PLUGIN_ID = "whisparr-v2-metadata-sync"
 
 REQUEST_TIMEOUT = 15
 

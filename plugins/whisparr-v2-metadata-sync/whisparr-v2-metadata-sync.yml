@@ -1,6 +1,6 @@
 name: Whisparr v2 Metadata Sync
 description: Sync metadata from Whisparr v2 to Stash on new scene creation.
-version: 0.1.0
+version: 0.1.1
 
 exec:
   - python3
