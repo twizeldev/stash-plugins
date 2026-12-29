@@ -1,0 +1,31 @@
+name: Noir Stash Companion
+description: A companion tool for sending metadata events to Noir automatically.
+version: 0.1.1
+
+exec:
+  - python3
+  - '{pluginDir}/noir-companion.py'
+
+interface: raw
+errLog: info
+
+hooks:
+  - name: Noir Sync
+    description: Sends scene, tag, performer or studio information to Noir.
+    triggeredBy:
+      - Scene.Update.Post
+      - Tag.Create.Post
+      - Tag.Update.Post
+      - Performer.Create.Post
+      - Performer.Update.Post
+      - Studio.Create.Post
+      - Studio.Update.Post
+
+settings:
+  noirUrl:
+    displayName: Noir URL
+    type: STRING
+
+  noirApiKey:
+    displayName: Noir API Key
+    type: STRING

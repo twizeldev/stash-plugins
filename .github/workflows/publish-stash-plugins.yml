@@ -1,0 +1,53 @@
+name: Publish Stash Plugins
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - 'plugins/**'
+      - 'scripts/**'
+      - 'requirements.txt'
+  
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v6
+        with:
+          fetch-depth: 0
+          persist-credentials: true
+      
+      - name: Install Python Dependencies
+        run: |
+          python3 -m venv .venv
+          .venv/bin/pip install -r requirements.txt
+      
+      - name: Build plugin repository
+        run: |
+          .venv/bin/python build-repository.py
+      
+      - name: Commit generated files
+        env:
+          BRANCH: ${{ github.ref_name }}
+        run: |
+          git config --global user.name "github-actions[bot]"
+          git config --global user.email "github-actions[bot]@users.noreply.github.com"
+
+          git add index.yml packages/
+
+          if git diff --cached --quiet; then
+            echo "No generated changes."
+            exit 0
+          fi
+
+          git commit -m "chore: update generated plugin repository"
+
+          git push origin "HEAD:$BRANCH"
