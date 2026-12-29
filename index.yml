@@ -1,0 +1,24 @@
+- id: noir-companion
+  name: Noir Stash Companion
+  version: 0.1.1
+  date: '2026-12-29 19:27:13'
+  path: packages/noir-companion.zip
+  sha256: 642e987ca99220c89ed9c6073c0dee6fb4f088be8e3ccc34725574e79a7dac5f
+  metadata:
+    description: A companion tool for sending metadata events to Noir automatically.
+- id: whisparr-v2-metadata-sync
+  name: Whisparr v2 Metadata Sync
+  version: 0.1.0
+  date: '2026-12-29 19:27:13'
+  path: packages/whisparr-v2-metadata-sync.zip
+  sha256: fb64692e14245c70e49f79de45c0652932ce513932e83b700b7a1c429667875c
+  metadata:
+    description: Sync metadata from Whisparr v2 to Stash on new scene creation.
+- id: whisparr-v3-metadata-sync
+  name: Whisparr v3 Metadata Sync
+  version: 0.1.0
+  date: '2026-12-29 19:27:13'
+  path: packages/whisparr-v3-metadata-sync.zip
+  sha256: 825e1a81282503afa9d5cc7e567ce9fb77633b62180ceebeda6764b2787c1edf
+  metadata:
+    description: Sync metadata from Whisparr v3 to Stash on new scene creation.
