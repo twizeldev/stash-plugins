@@ -32,7 +32,7 @@ jobs:
       
       - name: Build plugin repository
         run: |
-          .venv/bin/python build-repository.py
+          .venv/bin/python scripts/build-repository.py
       
       - name: Commit generated files
         env:
