@@ -8,10 +8,10 @@
     description: A companion tool for sending metadata events to Noir automatically.
 - id: whisparr-v2-metadata-sync
   name: Whisparr v2 Metadata Sync
-  version: 0.1.0
-  date: '2026-12-29 19:27:13'
+  version: 0.1.1
+  date: '2026-12-29 19:55:00'
   path: packages/whisparr-v2-metadata-sync.zip
-  sha256: fb64692e14245c70e49f79de45c0652932ce513932e83b700b7a1c429667875c
+  sha256: 97c0b096c75e6700307059a078f97ae659d7d1f1c5ff6060fd5d3ce07233f174
   metadata:
     description: Sync metadata from Whisparr v2 to Stash on new scene creation.
 - id: whisparr-v3-metadata-sync
